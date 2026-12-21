@@ -124,8 +124,8 @@ nexguard/
 tests/            pytest tests
 ```
 
-## More by m3lon
+## More by omerdeb
 
 [Computer Use Linux](https://github.com/omerdeb/computer-use-linux) ([site](https://computeruselinux.vercel.app)) · [Zen Browser Lite](https://github.com/omerdeb/zen-browser-lite) ([site](https://zenbrowserlite.vercel.app)) · [MAD68 HE Studio](https://github.com/omerdeb/mad68-linux) · [Colab LLM Launcher](https://github.com/omerdeb/colab-llm-launcher) · [YouTube](https://www.youtube.com/@omerdeb)
 
-Maintained by [m3lon](https://github.com/omerdeb).
+Maintained by [omerdeb](https://github.com/omerdeb).
