@@ -14,7 +14,7 @@ Before requesting assignment on an issue or opening a pull request, please **sta
 Requires Python 3.12+ (CI runs Python 3.12; also tested on 3.13).
 
 ```bash
-git clone https://github.com/m3lonxd/nexguard.git
+git clone https://github.com/omerdeb/nexguard.git
 cd nexguard
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt pytest httpx

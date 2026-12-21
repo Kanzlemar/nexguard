@@ -12,4 +12,4 @@ NexGuard is designed to run locally on a single host (`127.0.0.1` by default) an
 
 Please do not open public GitHub issues for undisclosed security vulnerabilities (such as authentication bypass, CSRF bypass, privilege escalation, or HTML/XSS injection in untrusted log fields).
 
-Instead, report vulnerabilities via [GitHub Private Vulnerability Reporting](https://github.com/m3lonxd/nexguard/security/advisories/new) with reproduction steps, affected component paths, and potential impact. Reports are reviewed promptly and credited upon remediation if desired.
+Instead, report vulnerabilities via [GitHub Private Vulnerability Reporting](https://github.com/omerdeb/nexguard/security/advisories/new) with reproduction steps, affected component paths, and potential impact. Reports are reviewed promptly and credited upon remediation if desired.
